@@ -50,7 +50,7 @@ internal class WireRequestsTest {
         assertEquals(LogLevel.WARNING, native.logLevel)
         assertEquals(LogLevel.DEBUG, config(enableLogs = true).toNative().logLevel)
         assertEquals("api.personaclick.com", config(apiDomain = " ").toNative().apiDomain)
-        assertEquals("app.personaclick.ru", native.appDomain)
+        assertEquals("app.personaclick.com", native.appDomain)
         assertNull(native.deviceId)
         assertNull(native.storageKey)
     }

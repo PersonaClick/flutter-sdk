@@ -32,24 +32,24 @@ void main() {
 
   group('requests.json', () {
     test('the list, with test mode and debug', () {
-      _expectUrl(PopupsV3Api.listUri('app.personaclick.ru', _id), request('list'));
+      _expectUrl(PopupsV3Api.listUri('app.personaclick.com', _id), request('list'));
       _expectUrl(
-        PopupsV3Api.listUri('app.personaclick.ru', _id, testMode: true, debug: true),
+        PopupsV3Api.listUri('app.personaclick.com', _id, testMode: true, debug: true),
         request('list_testmode_debug'),
       );
     });
 
     test('one popup, with test mode', () {
-      _expectUrl(PopupsV3Api.oneUri('app.personaclick.ru', 516, _id), request('one'));
+      _expectUrl(PopupsV3Api.oneUri('app.personaclick.com', 516, _id), request('one'));
       _expectUrl(
-        PopupsV3Api.oneUri('app.personaclick.ru', 516, _id, testMode: true),
+        PopupsV3Api.oneUri('app.personaclick.com', 516, _id, testMode: true),
         request('one_testmode'),
       );
     });
 
     test('events: channel only with subscribe', () {
       _expectUrl(
-        PopupsV3Api.eventsUri('app.personaclick.ru', 512),
+        PopupsV3Api.eventsUri('app.personaclick.com', 512),
         request('event_show'),
       );
       expect(
@@ -101,7 +101,7 @@ void main() {
           return (status: 200, body: '{"status":"success"}');
         };
         addTearDown(PopupsV3.reset);
-        final popups = sdk.popups..appHost = 'https://app.personaclick.ru/';
+        final popups = sdk.popups..appHost = 'https://app.personaclick.com/';
         Map<String, Object> body(String name) => <String, Object>{
           for (final entry
               in (request(name)['json'] as Map<String, Object?>).entries)
@@ -140,7 +140,7 @@ void main() {
             send: (method, uri, body) async =>
                 (status: status, body: jsonEncode(errors[name])),
           );
-          final result = await api.list('app.personaclick.ru', _id);
+          final result = await api.list('app.personaclick.com', _id);
           expect(result.outcome, PopupsV3ListOutcome.clientError, reason: name);
           expect(result.list.popups, isEmpty);
         }
@@ -148,14 +148,14 @@ void main() {
           send: (method, uri, body) async => (status: 502, body: 'Bad gateway'),
         );
         expect(
-          (await down.list('app.personaclick.ru', _id)).outcome,
+          (await down.list('app.personaclick.com', _id)).outcome,
           PopupsV3ListOutcome.failure,
         );
         final offline = PopupsV3Api(
           send: (method, uri, body) async => throw Exception('offline'),
         );
         expect(
-          (await offline.list('app.personaclick.ru', _id)).outcome,
+          (await offline.list('app.personaclick.com', _id)).outcome,
           PopupsV3ListOutcome.failure,
         );
       },
@@ -169,7 +169,7 @@ void main() {
       String? reason;
       expect(
         await api.one(
-          'app.personaclick.ru',
+          'app.personaclick.com',
           1,
           _id,
           onError: (error) => reason = error,
@@ -190,15 +190,15 @@ void main() {
           return (status: status, body: jsonEncode(errors['events_429']));
         },
       );
-      expect(await api.event('app.personaclick.ru', 1, _id, PopupV3Event.show), 429);
+      expect(await api.event('app.personaclick.com', 1, _id, PopupV3Event.show), 429);
       status = 200;
       expect(
-        await api.event('app.personaclick.ru', 1, _id, PopupV3Event.click),
+        await api.event('app.personaclick.com', 1, _id, PopupV3Event.click),
         isNull,
       );
       expect(calls, 1);
       clock.advance(const Duration(seconds: 61));
-      expect(await api.event('app.personaclick.ru', 1, _id, PopupV3Event.click), 200);
+      expect(await api.event('app.personaclick.com', 1, _id, PopupV3Event.click), 200);
       expect(calls, 2);
     });
 
@@ -213,20 +213,20 @@ void main() {
           return (status: status, body: '{}');
         },
       );
-      expect(await api.event('app.personaclick.ru', 1, _id, PopupV3Event.show), 200);
+      expect(await api.event('app.personaclick.com', 1, _id, PopupV3Event.show), 200);
       expect(calls, 2);
 
       calls = 0;
       statuses.addAll(<int?>[null, null]);
       expect(
-        await api.event('app.personaclick.ru', 1, _id, PopupV3Event.show),
+        await api.event('app.personaclick.com', 1, _id, PopupV3Event.show),
         isNull,
       );
       expect(calls, 2);
 
       calls = 0;
       statuses.add(400);
-      expect(await api.event('app.personaclick.ru', 1, _id, PopupV3Event.show), 400);
+      expect(await api.event('app.personaclick.com', 1, _id, PopupV3Event.show), 400);
       expect(calls, 1);
     });
 

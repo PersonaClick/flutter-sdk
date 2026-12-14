@@ -4,8 +4,6 @@ import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:personaclick_sdk/personaclick_sdk.dart';
-// ignore: implementation_imports
-import 'package:personaclick_sdk/src/v3/personalization_v3.dart';
 import 'package:personaclick_sdk_example/stories_polls_demo.dart';
 
 List<Story> _stories() {

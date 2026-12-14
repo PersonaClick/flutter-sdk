@@ -2,8 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:personaclick_sdk/personaclick_sdk.dart';
-// ignore: implementation_imports
-import 'package:personaclick_sdk/src/v3/personalization_v3.dart';
 import 'package:personaclick_sdk_example/demo_app.dart';
 import 'package:personaclick_sdk_example/game/game_screen.dart';
 import 'package:personaclick_sdk_example/main_shop.dart';

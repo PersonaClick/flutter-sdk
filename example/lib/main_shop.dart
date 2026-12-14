@@ -1,10 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:personaclick_sdk/personaclick_sdk.dart';
-// v3 (popups of the new builder, stories over API v3) is not public API; its gate is
-// lifted when v3 goes public. The example reaches it directly, which the analyzer
-// flags as an implementation import on purpose.
-// ignore: implementation_imports
-import 'package:personaclick_sdk/src/v3/personalization_v3.dart';
 
 import 'demo_app.dart';
 import 'shop/shop_home.dart';

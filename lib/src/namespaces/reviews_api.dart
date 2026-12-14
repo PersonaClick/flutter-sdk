@@ -6,7 +6,7 @@ import 'from_wire.dart';
 /// The customer's feedback — the `reviews` namespace: NPS, CSAT and CES ratings
 /// with the dictionaries their forms take questions and thanks from, and the
 /// reviews of products. The app collects a rating with its own form and sends it
-/// with a `create…` method. The polls go to the shop's app host (`app.personaclick.ru`
+/// with a `create…` method. The polls go to the shop's app host (`app.personaclick.com`
 /// unless its cluster has its own).
 ///
 /// What an `http` error means: polls — 400 wrong parameters, 402 not paid, 403

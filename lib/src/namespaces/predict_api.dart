@@ -11,7 +11,7 @@ class PredictApi {
   final String? _shopId;
 
   /// How likely the customer is to buy, from the products they viewed, put in the
-  /// cart or in favorites lately, from the shop's app host (`app.personaclick.ru` unless
+  /// cart or in favorites lately, from the shop's app host (`app.personaclick.com` unless
   /// its cluster has its own). `http` 402 for a shop without the service.
   Future<PurchaseProbability> getProbabilityToPurchase() async =>
       purchaseProbabilityFromWire(
