@@ -24,7 +24,7 @@ class PersonaClickConfig {
   /// The API's host; `api.personaclick.com` when null.
   final String? apiDomain;
 
-  /// The host of the shop's app API — polls, the search agent, predict; `app.personaclick.ru` when
+  /// The host of the shop's app API — polls, the search agent, predict; `app.personaclick.com` when
   /// null. A shop of its own cluster has its own.
   final String? appDomain;
 

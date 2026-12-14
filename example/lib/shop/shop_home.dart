@@ -2,11 +2,6 @@ import 'package:flutter/material.dart';
 import 'package:personaclick_sdk/personaclick_sdk.dart'
     hide Product, ProductCategory, ProductsListResponse;
 import 'package:personaclick_sdk/models.dart';
-// v3 (popups of the new builder, stories over API v3) is not public API; its gate is
-// lifted when v3 goes public. The example reaches it directly, which the analyzer
-// flags as an implementation import on purpose.
-// ignore: implementation_imports
-import 'package:personaclick_sdk/src/v3/personalization_v3.dart';
 
 import '../demo_app.dart';
 import 'shop.dart';
@@ -344,7 +339,7 @@ class _ShopCategoryGroup extends StatelessWidget {
 /// a story's product opens on the product page, a button's link to the game the game.
 /// `false` — not a stories link.
 bool openShopStoriesLink(BuildContext context, String url, String shopId) =>
-    PersonalizationStoriesV3.handleLink(
+    PersonalizationStories.handleLink(
       context,
       url,
       shopId: shopId,

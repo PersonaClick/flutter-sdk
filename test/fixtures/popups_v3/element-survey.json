@@ -9,7 +9,7 @@
         ],
         "flow": "оценка → поле комментария и кнопка → отправка → surveyThanksText",
         "request": {
-          "url": "POST https://app.personaclick.ru/api/v3/polls/nps/reviews",
+          "url": "POST https://app.personaclick.com/api/v3/polls/nps/reviews",
           "body": {
             "shop_id": "c1140c8254976de297c3caf971701a",
             "did": "<did>",

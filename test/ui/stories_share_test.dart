@@ -318,19 +318,19 @@ void main() {
     test('addresses go to the v3 host, the scheme is optional', () {
       expect(
         StoriesApiV3.uri(
-          'app.personaclick.ru',
+          'app.personaclick.com',
           <String>['a b', 'story', '40'],
           <String, String>{'shop_id': 's', 'did': 'd', 'slide_id': '37'},
         ).toString(),
-        'https://app.personaclick.ru/api/v3/storefront/stories/a%20b/story/40'
+        'https://app.personaclick.com/api/v3/storefront/stories/a%20b/story/40'
         '?shop_id=s&did=d&slide_id=37',
       );
       expect(
-        StoriesApiV3.uri(StoriesApiV3.host('https://app.personaclick.ru/')!, <String>[
+        StoriesApiV3.uri(StoriesApiV3.host('https://app.personaclick.com/')!, <String>[
           'b',
           'events',
         ], const <String, String>{}).toString(),
-        'https://app.personaclick.ru/api/v3/storefront/stories/b/events',
+        'https://app.personaclick.com/api/v3/storefront/stories/b/events',
       );
     });
 

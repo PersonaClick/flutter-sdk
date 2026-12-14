@@ -16,7 +16,7 @@ import 'to_wire.dart';
 ///
 /// The search agent (AI search) is a dialog the shop may show instead of the empty
 /// search: [agentEnabled] says whether to, [agentDialog] opens it and [agent] sends
-/// the customer's message. It lives on the shop's app host (`app.personaclick.ru`
+/// the customer's message. It lives on the shop's app host (`app.personaclick.com`
 /// unless its cluster has its own).
 class SearchApi {
   SearchApi(this._api, this._shopId, this._mirror);
