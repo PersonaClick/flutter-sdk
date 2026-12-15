@@ -14,7 +14,8 @@ abstract final class PersonalizationIcons {
   static const String bookmarkFill =
       'packages/personaclick_sdk/assets/icons/bookmark-fill.svg';
 
-  /// Кнопка плеера сторис «Нравится»: сердце контуром / залитое (стоит лайк).
+  /// Сердце контуром / залитое — иконки макета 2026-11: кнопка плеера сторис
+  /// «Нравится» (стоит лайк), избранное в карточке товара и корзине.
   static const String heart = 'packages/personaclick_sdk/assets/icons/heart.svg';
   static const String heartFill =
       'packages/personaclick_sdk/assets/icons/heart-fill.svg';
@@ -37,6 +38,10 @@ abstract final class PersonalizationIcons {
       'packages/personaclick_sdk/assets/icons/arrows-up-down.svg';
   static const String checkRosetteFill =
       'packages/personaclick_sdk/assets/icons/check-rosette-fill.svg';
+
+  /// Иконка вида «иконка» попапа (Popup/Modal 469:2767, Popup/Fullscreen 469:2835).
+  static const String checkShield =
+      'packages/personaclick_sdk/assets/icons/check-shield.svg';
   static const String copy = 'packages/personaclick_sdk/assets/icons/copy.svg';
   static const String crossLarge =
       'packages/personaclick_sdk/assets/icons/cross-large.svg';
@@ -66,6 +71,56 @@ abstract final class PersonalizationIcons {
   static const String starFill =
       'packages/personaclick_sdk/assets/icons/star-fill.svg';
 
+  // Добавлены с обновлением макета 2026-11. Сетки разные (16, 20, 24, 32, 48, 80),
+  // поэтому размер всегда задаёт компонент.
+  static const String angleLargeDown =
+      'packages/personaclick_sdk/assets/icons/angle-large-down.svg';
+  static const String angleLargeLeft =
+      'packages/personaclick_sdk/assets/icons/angle-large-left.svg';
+  static const String angleLargeUp =
+      'packages/personaclick_sdk/assets/icons/angle-large-up.svg';
+  static const String angleRight =
+      'packages/personaclick_sdk/assets/icons/angle-right.svg';
+  static const String arrowOutUpRight =
+      'packages/personaclick_sdk/assets/icons/arrow-out-up-right.svg';
+  static const String arrowRight =
+      'packages/personaclick_sdk/assets/icons/arrow-right.svg';
+  static const String arrowToTopBar =
+      'packages/personaclick_sdk/assets/icons/arrow-to-top-bar.svg';
+  static const String bags = 'packages/personaclick_sdk/assets/icons/bags.svg';
+  static const String checkCircle =
+      'packages/personaclick_sdk/assets/icons/check-circle.svg';
+  static const String checkLarge =
+      'packages/personaclick_sdk/assets/icons/check-large.svg';
+  static const String checkRosette =
+      'packages/personaclick_sdk/assets/icons/check-rosette.svg';
+  static const String envelope =
+      'packages/personaclick_sdk/assets/icons/envelope.svg';
+  static const String exclamationCircle =
+      'packages/personaclick_sdk/assets/icons/exclamation-circle.svg';
+  static const String eyeSlash =
+      'packages/personaclick_sdk/assets/icons/eye-slash.svg';
+  static const String logOut = 'packages/personaclick_sdk/assets/icons/log-out.svg';
+  static const String messageCenter =
+      'packages/personaclick_sdk/assets/icons/message-center.svg';
+  static const String messageLeftCheck =
+      'packages/personaclick_sdk/assets/icons/message-left-check.svg';
+  static const String minusLarge =
+      'packages/personaclick_sdk/assets/icons/minus-large.svg';
+  static const String penPaper =
+      'packages/personaclick_sdk/assets/icons/pen-paper.svg';
+  static const String plusLarge =
+      'packages/personaclick_sdk/assets/icons/plus-large.svg';
+  static const String shoppingCart =
+      'packages/personaclick_sdk/assets/icons/shopping-cart.svg';
+  static const String star = 'packages/personaclick_sdk/assets/icons/star.svg';
+  static const String trashCanAlt =
+      'packages/personaclick_sdk/assets/icons/trash-can-alt.svg';
+  static const String trashCanAltFill =
+      'packages/personaclick_sdk/assets/icons/trash-can-alt-fill.svg';
+  static const String userHexagon =
+      'packages/personaclick_sdk/assets/icons/user-hexagon.svg';
+
   static const List<String> all = <String>[
     angleDown,
     angleLargeRight,
@@ -76,6 +131,7 @@ abstract final class PersonalizationIcons {
     bookmark,
     bookmarkFill,
     checkRosetteFill,
+    checkShield,
     copy,
     crossLarge,
     cross,
@@ -95,5 +151,30 @@ abstract final class PersonalizationIcons {
     starFill,
     thumbDown,
     thumbDownFill,
+    angleLargeDown,
+    angleLargeLeft,
+    angleLargeUp,
+    angleRight,
+    arrowOutUpRight,
+    arrowRight,
+    arrowToTopBar,
+    bags,
+    checkCircle,
+    checkLarge,
+    checkRosette,
+    envelope,
+    exclamationCircle,
+    eyeSlash,
+    logOut,
+    messageCenter,
+    messageLeftCheck,
+    minusLarge,
+    penPaper,
+    plusLarge,
+    shoppingCart,
+    star,
+    trashCanAlt,
+    trashCanAltFill,
+    userHexagon,
   ];
 }
